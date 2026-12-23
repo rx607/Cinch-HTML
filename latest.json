@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
+  "versionCode": 40,
   "versionName": "1.6.0.1",
-  "size": 32280479,
-  "sha256": "bd9b1f2fe0f6efe754599dd8072c3fdca770e28cbf00c6789d80e2bc75f4866e",
+  "size": 18268067,
+  "sha256": "3a8b0b68189a9d92b2a3f8e90295526bbb9eea62a8cd36c4435029bb98865b50",
   "notes": "Cinch HTML v1.6.0.1 可直接覆盖升级。请保留原应用，无需卸载或重新导入文件。"
 }
