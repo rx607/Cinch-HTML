@@ -1,7 +1,8 @@
 {
-  "versionCode": 40,
+  "versionCode": 41,
   "versionName": "1.6.0.1",
-  "size": 18268067,
-  "sha256": "3a8b0b68189a9d92b2a3f8e90295526bbb9eea62a8cd36c4435029bb98865b50",
-  "notes": "Cinch HTML v1.6.0.1 可直接覆盖升级。请保留原应用，无需卸载或重新导入文件。"
+  "size": 18272163,
+  "sha256": "fb375c8f429b66a4158d4ee31b178e7ec1766e04034fd5e12a4aedfbad6070d0",
+  "notes": "Cinch HTML v1.6.0.1 可直接覆盖升级。请保留原应用，无需卸载或重新导入文件。",
+  "giteeRepo": "liu-guixu/cinch-html"
 }
