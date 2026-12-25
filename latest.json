@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.6.0.1",
-  "size": 18272163,
-  "sha256": "fb375c8f429b66a4158d4ee31b178e7ec1766e04034fd5e12a4aedfbad6070d0",
-  "notes": "Cinch HTML v1.6.0.1 可直接覆盖升级。请保留原应用，无需卸载或重新导入文件。",
+  "versionCode": 42,
+  "versionName": "1.6.0.2",
+  "size": 18280430,
+  "sha256": "9a6807a4dcc52ffe181690417ba62efd437730745a2218bf1dd9e2dd42351dd0",
+  "notes": "新增交互状态记忆，可在阅读页按文档关闭或重置。检查更新优先访问 Gitee。「示例HTML」更名为「自测HTML」。可直接覆盖安装，无需卸载。",
   "giteeRepo": "liu-guixu/cinch-html"
 }
