@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "1.6.0.2",
-  "size": 18280430,
-  "sha256": "9a6807a4dcc52ffe181690417ba62efd437730745a2218bf1dd9e2dd42351dd0",
-  "notes": "新增交互状态记忆，可在阅读页按文档关闭或重置。检查更新优先访问 Gitee。「示例HTML」更名为「自测HTML」。可直接覆盖安装，无需卸载。",
+  "versionCode": 43,
+  "versionName": "1.6.0.3",
+  "size": 18321503,
+  "sha256": "fa4e25c6ff2a3ffbf351a5f8d46cdb151e6ec57108c387f14e9b561f3d4c43b0",
+  "notes": "新增沉浸阅读，可收起工具栏，点顶部箭头即可恢复。支持直接打开包含网页、图片、CSS 和 JavaScript 的 ZIP 文件。修复返回主页后阅读进度条偶尔消失的问题。可直接覆盖安装，无需卸载。",
   "giteeRepo": "liu-guixu/cinch-html"
 }
