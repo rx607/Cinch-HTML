@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "1.6.0.3",
-  "size": 18321503,
-  "sha256": "fa4e25c6ff2a3ffbf351a5f8d46cdb151e6ec57108c387f14e9b561f3d4c43b0",
-  "notes": "新增沉浸阅读，可收起工具栏，点顶部箭头即可恢复。支持直接打开包含网页、图片、CSS 和 JavaScript 的 ZIP 文件。修复返回主页后阅读进度条偶尔消失的问题。可直接覆盖安装，无需卸载。",
+  "versionCode": 44,
+  "versionName": "1.6.0.4",
+  "size": 18325599,
+  "sha256": "0a2b70de48b9260f44e39137cc63878a77d9981844a03a3312f315bc3c1f8da0",
+  "notes": "最近打开和收藏夹中的长标题可换行，文件名单独显示。从微信、QQ 等应用打开时，尽量保留原文件名，自动隐藏临时编号。长按文档可查看完整标题、修改应用内文件名。可直接覆盖安装，无需清除缓存。",
   "giteeRepo": "liu-guixu/cinch-html"
 }
